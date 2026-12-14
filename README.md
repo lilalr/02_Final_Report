@@ -177,17 +177,18 @@ Untuk dashboard: **Tableau Public** (gratis, dengan akun).
 Perkiraan waktu: beberapa menit untuk unduh dan cleaning, dan model sekitar 1 menit. Pengaturan bulan ada di variabel `BULAN = 10` pada bagian 1.
 
 ---
-
 ## 9. Struktur Repository & Berkas Proyek
 
 Di repository GitHub (`02_Final_Report`):
+
+```text
+02_Final_Report/
 ├── README.md
-└── YellowTaxi_Oktober.ipynb
-└── screenshot dashboard
+├── YellowTaxi_Oktober.ipynb
+└── [nama_screenshot_dashboard.png]
+```
 
-Untuk folder submission Google Drive (`02_Final_Report`l) laporan, link github, dan link dashboard.
-
----
+Untuk folder submission Google Drive (`02_Final_Report`), laporan, link github, dan link dashboard.
 
 ## 10. Keterbatasan
 
